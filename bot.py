@@ -13,7 +13,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 from aiogram.types import KeyboardButton, Message, ReplyKeyboardMarkup
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 
-BOT_TOKEN = "9280468028:AAHtf6jyOp9Tzer-0f1MERjPT6pfCTb9mxO"
+BOT_TOKEN = "9280468028:AAHtf6jyOp9Tzer-0f1MERjPT6pfCTb9mx0"
 CHAT_ID = -5591991461
 ADMIN_ID = 5856857642
 TZ = ZoneInfo("Europe/Moscow")
